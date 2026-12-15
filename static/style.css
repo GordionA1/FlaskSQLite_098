@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Georgia", "Palatino Linotype", serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1f1a24, #0d0b10);
+    color: #2c1e12;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 20px;
+}
+
+.container {
+    background: linear-gradient(145deg, #f4e8d1, #e6d3ad);
+    padding: 36px;
+    border-radius: 12px;
+    border: 2px solid #b8860b;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.75), inset 0 0 25px rgba(139, 90, 43, 0.25);
+    width: 720px;
+    max-width: 100%;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 26px;
+    font-size: 30px;
+    color: #5c1916;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(184, 134, 11, 0.45);
+    padding-bottom: 12px;
+}
+
+.btn {
+    padding: 9px 16px;
+    border: 1px solid #b8860b;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #3d2b1f;
+    color: #f3e5ab;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #523a28;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, #740001, #ae0001);
+    color: #ffd700;
+    border-color: #d4af37;
+}
+
+.btn.danger {
+    background: #2a1515;
+    color: #ff6b6b;
+    border-color: #8b0000;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #faf0dc;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #c5a059;
+    box-shadow: 0 4px 10px rgba(44, 30, 18, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(184, 134, 11, 0.35);
+}
+
+.card h3 { font-size: 17px; color: #4a1010; margin-bottom: 6px; }
+.card p { font-size: 14px; font-style: italic; color: #5a4634; margin-bottom: 16px; }
+.card-actions, .form-actions { display: flex; justify-content: space-between; gap: 8px; }
+
+.form { display: flex; flex-direction: column; }
+.form label { font-size: 14px; font-weight: bold; color: #4a1010; margin-bottom: 6px; }
+
+.form input {
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    border: 1px solid #b8860b;
+    background: #fffaf0;
+    color: #2c1e12;
+    font-size: 15px;
+    outline: none;
+}
+
+.form input:focus {
+    border-color: #740001;
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.6);
+}
+
+.empty { text-align: center; font-style: italic; color: #5a4634; margin-top: 20px; }
